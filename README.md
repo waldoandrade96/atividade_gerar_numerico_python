@@ -1,7 +1,7 @@
 # Relatório da Atividade 2 — Soma de Valores em Paralelo
 
 **Disciplina:** Computação Paralela e Distribuída
-**Aluno(s):** Matheus Nery Walkowicz
+**Aluno(s):** Waldo Andrade Silva
 **Turma:** Noturno
 **Professor:** Rafael Marconi Ramos
 **Data:** 18/03/2026
